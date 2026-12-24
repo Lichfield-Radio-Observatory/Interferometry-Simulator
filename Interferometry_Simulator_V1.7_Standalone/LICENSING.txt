@@ -1,0 +1,122 @@
+Interferometry Simulator - radio interferometry simulator and back-yard
+dish planner for amateur radio astronomy
+Copyright (C) 2026 Andrew Thornett <contact@astronomy.me.uk>
+Developed with the assistance of Claude AI (Anthropic).
+Version V1.7 BETA (24 December 2026). Feedback and problem reports:
+contact@astronomy.me.uk
+
+SPDX-License-Identifier: AGPL-3.0-only
+
+LICENCE
+=======
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, version 3 (AGPL-3.0) - the same licence as
+RadioScope.
+
+This program is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero
+General Public License for more details.
+
+The full licence text is in LICENSE.txt, which is included with every
+copy of the Interferometry Simulator. It is also embedded in the program
+(in the .grc file and in ifsim.py) and shown on the "Licence and credits"
+tab, whose "Save licence files..." button writes LICENSE.txt, this
+notice and DISCLAIMER.txt. The original is at https://www.gnu.org/licenses/agpl-3.0.txt
+
+PERMANENT BETA - DISCLAIMER
+===========================
+The Interferometry Simulator is amateur-produced beta software and no
+version is ever declared final. There is no warranty of any kind, no
+liability is accepted for any loss or damage from its use, and its
+security cannot be guaranteed: use it at your own risk. The full text
+is in DISCLAIMER.txt (also on the "Licence and credits" tab). Please
+report problems to contact@astronomy.me.uk
+
+WHAT IS COVERED
+===============
+AGPL-3.0 covers everything written for the Interferometry Simulator by
+Andrew Thornett, including:
+- Interferometry_Simulator_V1.7_241226.grc: the flowgraph, its layout and
+  its embedded Python - the simulator module "ifsim" (Back-yard Planner,
+  Fringe Explorer, Aperture Synthesis, live output, help, manual and
+  licence tabs) and the "Simulated correlator output" block;
+- the Standalone version (Windows, Linux and macOS): the simulator folder
+  (ifsim.py and offline_bundle.py), Interferometry_Simulator.py and the
+  .bat and .sh install, start, check and offline-bundle files (adapted
+  from RadioScope's, by the same author, also under AGPL-3.0);
+- the user manuals (Word and in-program), README and DISCLAIMER files.
+
+WHAT THIS MEANS IN PRACTICE
+===========================
+- You may use the Interferometry Simulator for any purpose, free of charge.
+- You may study and modify the flowgraph and the Python code.
+- You may share original or modified copies, provided that:
+    * they are released under AGPL-3.0 as well;
+    * the source code (the .grc file and the .py, .bat and .sh files) is
+      included or offered with them;
+    * this notice and the copyright lines are kept, and changes are marked.
+- If you run a modified version that other people use over a network,
+  you must offer those users its source code.
+- Standalone version: anyone who receives a copy is entitled to the
+  corresponding source code. The ZIP already contains it (all files are
+  plain, readable source); you can also ask the author at
+  contact@astronomy.me.uk.
+- There is no warranty (AGPL-3.0 sections 15 and 16).
+
+INSPIRATION AND ACKNOWLEDGEMENTS
+================================
+The Interferometry Simulator is an independent implementation: no code
+from the following programs has been copied or included. Their features
+and their way of teaching interferometry inspired it, and their authors
+are gratefully acknowledged:
+- Radio Interferometer Explorer - Joachim Koeppen, Institut fuer
+  Theoretische Physik und Astrophysik, Kiel (2024). The Fringe Explorer
+  tab follows its instrument configurations, antenna patterns, sky
+  sources and display settings.
+  https://portia.astrophysik.uni-kiel.de/~koeppen/JS/InterferometerExplorer.html
+- Virtual Radio Interferometer (VRI) - Nuria McKay, Derek McKay and Mark
+  Wieringa (Nuffield Radio Astronomy Laboratories, Jodrell Bank, and the
+  Australia Telescope National Facility). The Aperture Synthesis tab
+  follows its array / uv coverage / Fourier plane / image panels and its
+  accumulation of several array configurations.
+  https://www.narrabri.atnf.csiro.au/astronomy/vri.html
+- Friendly VRI - Cormac Purcell (successor to VRI): observation lists
+  combining array configurations, hour-angle ranges and image models.
+  https://crpurcell.github.io/friendlyVRI
+- APSYNSIM - Ivan Marti-Vidal (Onsala Space Observatory / University of
+  Valencia), GPL-3.0: interactive antenna dragging with live updates,
+  image files as sky models, visibility weighting, antenna gain errors and
+  CLEAN with residuals. https://launchpad.net/apsynsim
+  (I. Marti-Vidal, "APSYNSIM: An Interactive Tool To Learn
+  Interferometry", Proc. 13th EVN Symposium, 2016, arXiv:1706.00936)
+- RadioScope - Andrew Thornett (AGPL-3.0): the Standalone installer,
+  start, check and offline-bundle files and offline_bundle.py are adapted
+  from RadioScope's.
+
+THIRD-PARTY SOFTWARE (not included; obtain or install separately)
+================================================================
+- GNU Radio and GNU Radio Companion (GPL-3.0) - GNU Radio version only.
+- Python (PSF licence), NumPy (BSD-3-Clause), SciPy (BSD-3-Clause,
+  optional), Matplotlib (Matplotlib licence, PSF-based), PyQt5 (Riverbank
+  Computing, GPL-3.0) and Qt (LGPL-3.0 / GPL-3.0).
+- Standalone version: the installer downloads Miniforge3 (BSD-3-Clause)
+  and packages from conda-forge; each keeps its own licence.
+
+Offline bundle (Standalone version, only if you make one):
+- Make_Offline_Bundle_Run-as-administrator.bat / Make_Offline_Bundle.sh
+  download Miniforge3 and the conda-forge packages the installer uses,
+  unchanged, into Interferometry_Simulator_offline, each with its own
+  licence. The bundle's SOURCES_AND_LICENCES.txt and
+  packages_licences.csv list every package, its licence and where its
+  source code is, with the written offer of source code that the GPL and
+  LGPL ask for. Whoever gives a bundle out must give that file with it and
+  be able to supply the source of its GPL and LGPL packages on request.
+
+SOURCE DATA
+===========
+Source flux models are approximate planning values: Cas A (Baars et al.
+1977 power law with its secular decrease), Cyg A, Tau A and Vir A power
+laws, and a quiet-Sun brightness-temperature model. Check current values
+before an observation.

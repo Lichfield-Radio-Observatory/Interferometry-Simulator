@@ -1,0 +1,7 @@
+# For running the Standalone version with your own Python (instead of the installer):
+#   python -m pip install -r requirements.txt
+#   python Interferometry_Simulator.py
+numpy
+scipy
+matplotlib
+PyQt5
